@@ -1,25 +1,35 @@
-import logo from './logo.svg';
-import './App.css';
+import Navbar from "./Components/Navbar"
+import Hero from "./Components/Hero"
+import HeroImages from "./Components/HeroImages"
+import Solution from "./Components/Solution"
+import InformationCenter from "./Components/InformationCenter"
+import Enterprise from "./Components/Enterprise"
+import BusinessBenefits from "./Components/BusinessBenefits"
+import Security from "./Components/Security"
+import FAQ from "./Components/FAQ"
+import Footer from "./Components/Footer"
+import Demo from "./Components/Demo"
+import WhyWaydone from "./Components/WhyWaydone"
+import TargetAudience from "./Components/TargetAudience"
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+function App(){
+    return(
+        <>
+            <Navbar/>
+            <Hero/>
+            <HeroImages/>
+            <Solution/>
+            <InformationCenter/>
+            <Enterprise/>
+            <BusinessBenefits/>
+            <TargetAudience/>
+            <Security/>
+            <Demo/>
+            <WhyWaydone/>
+            <FAQ/>
+            <Footer/>
+        </>
+    )
 }
 
-export default App;
+export default App
