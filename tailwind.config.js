@@ -19,11 +19,21 @@ module.exports = {
           "50%": { transform: "translateY(-25px)" },
           "100%": { transform: "translateY(0px)" },
         },
+
+        marquee: {
+          "0%": {
+            transform: "translateX(0)",
+          },
+          "100%": {
+            transform: "translateX(-50%)",
+          },
+        },
       },
 
       animation: {
         popUp: "popUp 0.8s ease-out forwards",
         floatSlow: "floatSlow 6s ease-in-out infinite",
+        marquee: "marquee 25s linear infinite",
       },
     },
   },

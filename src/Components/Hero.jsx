@@ -13,19 +13,15 @@ function Hero() {
           First AI Enablement-as-a-Service Platform
         </span>
 
-        <h1 className="mt-8 text-4xl sm:text-5xl md:text-6xl font-bold leading-tight text-white animate-popUp [animation-delay:150ms]">
-          WayDone AI{" "}
+        <h1 className="mt-8 text-4xl sm:text-5xl md:text-6xl font-bold leading-tight text-white animate-popUp [animation-delay:150ms]">WayDone AI{" "}
           <span className="bg-gradient-to-r from-indigo-400 via-violet-400 to-fuchsia-400 bg-clip-text text-transparent">
             IntelliMesh
           </span>
         </h1>
 
-        <p className="mt-6 text-lg sm:text-xl md:text-2xl font-medium text-slate-200 animate-popUp [animation-delay:300ms]">
-          Intelligent System Orchestration Layer
-        </p>
+        <p className="mt-6 text-lg sm:text-xl md:text-2xl font-medium text-slate-200 animate-popUp [animation-delay:300ms]">Intelligent System Orchestration Layer</p>
 
-        <p className="mt-5 max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-slate-400 leading-relaxed animate-popUp [animation-delay:450ms]">
-          Transform your existing software into an AI-driven platform in{" "}
+        <p className="mt-5 max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-slate-400 leading-relaxed animate-popUp [animation-delay:450ms]">Transform your existing software into an AI-driven platform in{" "}
           <span className="font-semibold text-slate-200">days, not months.</span>
         </p>
 

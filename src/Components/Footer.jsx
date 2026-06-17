@@ -11,7 +11,6 @@ function Footer() {
   return (
     <footer className="bg-slate-900 text-white">
       <div className="max-w-7xl mx-auto px-8 py-16">
-
         <div className="mb-12">
           <h1 className="text-5xl font-bold">
             <span className="text-indigo-500">W</span>ayDone.AI
@@ -23,7 +22,6 @@ function Footer() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
-
           <div>
             <h2 className="text-xl font-semibold mb-5">Platform</h2>
             <ul className="space-y-3 text-gray-300">
