@@ -4,11 +4,11 @@ import image3 from "../assets/images/image3.png";
 
 function HeroImages() {
   return (
-    <section className="bg-gradient-to-r from-pink-100 via-blue-100 to-green-10 flex justify-center py-10 sm:py-20 overflow-hidden relative z-0">
-      <div className="relative w-full sm:w-[1300px] h-[400px] sm:h-[850px] flex justify-center z-0">
-        <img src={image1} alt="Dashboard" className="absolute w-[220px] sm:w-[550px] rounded-2xl shadow-xl left-0 sm:left-[120px] top-0 hover:scale-105 duration-300 z-[1]"/>
-        <img src={image2} alt="Information Center" className="absolute w-[220px] sm:w-[550px] rounded-2xl shadow-xl left-[60px] sm:left-[380px] top-[80px] sm:top-[170px] hover:scale-105 duration-300 z-[2]"/>
-        <img src={image3} alt="Report Craft" className="absolute w-[220px] sm:w-[550px] rounded-2xl shadow-xl left-[120px] sm:left-[640px] top-[160px] sm:top-[320px] hover:scale-105 duration-300 z-[3]"/>
+    <section className="relative overflow-hidden bg-[#0B0B12] px-4 py-16 sm:py-24">
+      <div className="relative max-w-7xl mx-auto h-[420px] sm:h-[650px] lg:h-[850px]">
+        <img src={image1} alt="Dashboard" className="absolute top-0 left-0 w-[240px] sm:w-[380px] lg:w-[520px] rounded-2xl shadow-2xl cursor-pointer z-10 transition-all duration-500 ease-out hover:scale-105 hover:-translate-y-6 hover:z-50 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)] float-animation ring-1 ring-white/10"/>
+        <img src={image2} alt="Information Center" className=" absolute top-[110px] sm:top-[180px] left-1/2 -translate-x-1/2 w-[240px] sm:w-[380px] lg:w-[520px] rounded-2xl shadow-2xl cursor-pointer z-20 transition-all duration-500 ease-out hover:scale-105 hover:-translate-y-6 hover:z-50 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)] float-animation-delay ring-1 ring-white/10"/>
+        <img src={image3} alt="Report Craft" className=" absolute bottom-0 right-0 w-[240px] sm:w-[380px] lg:w-[520px] rounded-2xl shadow-2xl cursor-pointer z-30 transition-all duration-500 ease-out hover:scale-105 hover:-translate-y-6 hover:z-50 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)] float-animation-slow ring-1 ring-white/10"/>
       </div>
     </section>
   );

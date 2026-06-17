@@ -1,53 +1,61 @@
 import informationImage from "../assets/images/information-center.png";
 
+const tabs = [
+  "Information Center",
+  "Insight Studio",
+  "Report Craft",
+  "Commercial Hub",
+  "Smart Virtual Agent",
+  "Appointment Booking",
+];
+
 function InformationCenter() {
-
-  const tabs = [
-    "Information Center",
-    "Insight Studio",
-    "Report Craft",
-    "Commercial Hub",
-    "Smart Virtual Agent",
-    "Appointment Booking",
-  ];
-
   return (
-
-    <section className="bg-[#F5F5F5] py-[90px] px-6">
-      <div className="text-center mb-[55px]">
-        <h1 className="text-[58px] leading-none font-[700] tracking-[-1.5px] text-black">Features Overview:{" "}<span className="bg-gradient-to-r from-[#5BA9E3] to-[#E25062] bg-clip-text text-transparent"> WayDone AI</span>{" "}at Work</h1>
+    <section className="bg-[#F5F5F5] py-14 sm:py-20 px-4 overflow-hidden">
+      <div className="text-center mb-10 sm:mb-14">
+        <h1 className="text-3xl sm:text-5xl font-bold leading-tight text-black max-w-4xl mx-auto">
+          Features Overview: <span className="bg-gradient-to-r from-indigo-500 to-violet-500 bg-clip-text text-transparent">WayDone AI</span> at Work
+        </h1>
       </div>
 
-      <div className="max-w-[1680px] mx-auto mb-[55px]">
-        <div className="bg-white border border-[#D7D7D7] rounded-full px-[12px] py-[10px] flex items-center justify-between gap-4 overflow-x-auto">
-          <button className="whitespace-nowrap bg-[#6C5CE7] text-white text-[21px] font-[500] px-[34px] py-[16px] rounded-full leading-none cursor-default">Information Center</button>
+      <div className="max-w-7xl mx-auto grid lg:grid-cols-[260px_1fr] gap-6">
 
-          {tabs.slice(1).map((tab) => (
-            <button key={tab} className="whitespace-nowrap text-[21px] font-[400] text-[#6B6B6B] px-[10px] py-[10px] rounded-full transition-all duration-300 hover:shadow-[0_4px_14px_rgba(0,0,0,0.10)] hover:text-black">{tab}</button>
-          ))}
-        </div>
-      </div>
-
-      <div className="max-w-[1680px] mx-auto bg-[#F1ECFF] rounded-[42px] px-[50px] py-[55px]">
-        <div className="grid lg:grid-cols-2 gap-[40px] items-center">
-          <div className="max-w-[760px]">
-            <span className="inline-block border border-[#7B61FF] text-[#6F59E8] px-[18px] py-[9px] rounded-full font-[500] text-[16px] leading-none">Your Unified AI Knowledge Hub</span>
-            <h2 className="text-[64px] leading-[1.05] font-[700] text-black mt-[34px] mb-[34px]">Information Center</h2>
-            <p className="text-[22px] leading-[2.2] text-[#2D2D2D] max-w-[760px] font-[400]">WayDone.AI Information Center unifies{" "}
-              <span className="font-[700]">documents, FAQs,</span>{" "}and{" "}
-              <span className="font-[700]">live data</span>{" "}into one searchable intelligence hub. Instantly access{" "}
-              <span className="font-[700]">verified answers, policies,</span>{" "}and{" "}
-              <span className="font-[700]">real-time</span>{" "}insights all powered by{" "}
-              <span className="font-[700]">contextual understanding.</span>
-            </p>
-
-            <button className="mt-[42px] bg-[#59C13B] hover:bg-[#4FAE34] text-white font-[600] text-[22px] px-[34px] py-[18px] rounded-full shadow-[0_10px_25px_rgba(89,193,59,0.30)] transition-all duration-300 flex items-center gap-[16px]">Book a Demo
-              <span className="bg-white text-[#59C13B] w-[34px] h-[34px] rounded-full flex items-center justify-center text-[22px] font-bold">→</span>
-            </button>
+        <div className="overflow-x-auto lg:overflow-visible">
+          <div className="flex lg:flex-col gap-3 min-w-max lg:min-w-0">
+            {tabs.map((tab, index) => (
+              <button key={tab} className={`whitespace-nowrap px-5 py-3 rounded-2xl text-sm font-medium transition ${index === 0 ? "bg-indigo-500 text-white shadow-md" : "bg-white text-gray-500 hover:bg-gray-100 hover:text-black"}`}>{tab}</button>
+            ))}
           </div>
+        </div>
 
-          <div className="flex justify-center items-center">
-            <img src={informationImage} alt="Information Center" className="w-full max-w-[720px] object-contain drop-shadow-[0_14px_28px_rgba(0,0,0,0.10)]"/>
+        <div className="bg-indigo-50 rounded-[28px] p-5 sm:p-8 lg:p-12">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            <div>
+              <span className="inline-block border border-indigo-400 text-indigo-600 px-4 py-2 rounded-full text-xs sm:text-sm font-medium">
+                Your Unified AI Knowledge Hub
+              </span>
+
+              <h2 className="mt-5 text-3xl sm:text-5xl font-bold leading-tight text-black">
+                Information Center
+              </h2>
+
+              <p className="mt-5 text-[15px] sm:text-lg leading-relaxed text-gray-700">
+                WayDone.AI Information Center unifies <span className="font-semibold">documents, FAQs,</span> and{" "}
+                <span className="font-semibold">live data</span> into one searchable intelligence hub. Instantly
+                access <span className="font-semibold">verified answers and policies</span> with real-time
+                contextual insights.
+              </p>
+
+              <button className="mt-7 w-full sm:w-auto bg-green-500 hover:bg-green-600 text-white px-7 py-4 rounded-full font-semibold text-sm sm:text-base shadow-lg flex items-center justify-center gap-3 transition">Book a Demo
+                <span className="bg-white text-green-500 w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold">
+                  →
+                </span>
+              </button>
+            </div>
+
+            <div className="flex justify-center lg:justify-end">
+              <img src={informationImage} alt="Information Center" className="w-full max-w-[520px] object-contain drop-shadow-[0_14px_28px_rgba(0,0,0,0.1)] hover:scale-105 transition duration-500"/>
+            </div>
           </div>
         </div>
       </div>

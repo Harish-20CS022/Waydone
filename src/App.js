@@ -14,7 +14,7 @@ import TargetAudience from "./Components/TargetAudience"
 
 function App(){
     return(
-        <>
+        <div className="bg-[#F6F8FC] text-slate-900">
             <Navbar/>
             <Hero/>
             <HeroImages/>
@@ -28,7 +28,7 @@ function App(){
             <WhyWaydone/>
             <FAQ/>
             <Footer/>
-        </>
+        </div>
     )
 }
 

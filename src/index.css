@@ -2,11 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
-@keyframes scrollLeft {
-  from {
-    transform: translateX(0);
+
+@keyframes float {
+  0% {
+    translate: 0 0px;
   }
-  to {
-    transform: translateX(-50%);
+
+  50% {
+    translate: 0 -12px;
   }
+
+  100% {
+    translate: 0 0px;
+  }
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+.float-animation-delay {
+  animation: float 7s ease-in-out infinite;
+}
+
+.float-animation-slow {
+  animation: float 8s ease-in-out infinite;
 }
